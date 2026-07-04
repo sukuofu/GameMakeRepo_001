@@ -1,0 +1,7 @@
+﻿type,character,expression,text,background,bgm,position
+background,,,,room01,,
+bgm,,,,,bgm_title,
+dialogue,ヒロイン,normal,「やっと来てくれたのね。待ってたわ」,,,center
+dialogue,主人公,normal,「悪い、少し遅れた」,,,left
+dialogue,ヒロイン,smile,「まあいいわ。それより……一緒に遊ばない？」,,,center
+scene_change,,,minigame:chapter01_after,,,

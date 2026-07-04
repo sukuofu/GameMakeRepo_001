@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(winget install *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Unity\\\\Hub\\\\Editor\\\\6000.4.12f1\\\\Editor\\\\Unity.exe\" -createProject \"D:\\\\Newproject\\\\NovelMinigame\" -batchmode -quit 2>&1; Write-Host \"完了: $LASTEXITCODE\")",
+      "Bash(gh api *)",
+      "WebFetch(domain:github.com)",
+      "PowerShell(node --version 2>&1)",
+      "PowerShell(netstat *)",
+      "PowerShell(head *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(Stop-Process *)",
+      "mcp__mcp-unity__get_scene_info",
+      "mcp__mcp-unity__get_console_logs",
+      "Bash(mkdir -p \"D:/Newproject/NovelMinigame/Assets/Scripts/Core\")",
+      "Bash(mkdir -p \"D:/Newproject/NovelMinigame/Assets/Scripts/Novel\")",
+      "Bash(mkdir -p \"D:/Newproject/NovelMinigame/Assets/StreamingAssets/Scenarios\")",
+      "PowerShell($bytes = [System.IO.File]::ReadAllBytes\\(\"D:\\\\Newproject\\\\NovelMinigame\\\\Assets\\\\StreamingAssets\\\\Scenarios\\\\chapter01.csv\"\\); $bytes[0..3] | ForEach-Object { \"{0:X2}\" -f $_ })"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "mcp-unity"
+  ]
+}
